@@ -1,0 +1,58 @@
+# Python / tooling
+__pycache__/
+*.py[cod]
+*$py.class
+.Python
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.venv/
+venv/
+*.egg-info/
+dist/
+build/
+
+# Secrets / local env
+.env
+.env.*
+!.env.example
+
+# Clone cache & checkpoints (regenerate locally)
+cache/
+repos_cache/
+**/checkpoint.json
+**/repo_cache_roll_manifest.jsonl
+
+# Large vendored datasets (bring your own; see README)
+data_sources/
+external/
+
+# Registry export drops (often site-specific)
+registry_exports/**
+!registry_exports/.gitkeep
+
+# Pipeline / handoff outputs — archive offline, do not publish to public git by default
+results*/
+final_*/
+*_archive/
+*_partial/
+*_preview/
+
+# 历史小样 / 交接目录（内含本机路径与派生 CSV，不入公共快照）
+handoff_*/
+final_handoff_*/
+
+# Large leaderboard metadata (optional: obtain separately ~6MB)
+mcp_servers_top1k.json
+
+# Logs at repo root / orchestration
+*.log
+nohup.out
+orchestration*.log
+
+# Jupyter / IDE
+.idea/
+.vscode/
+
+.DS_Store
+
